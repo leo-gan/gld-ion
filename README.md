@@ -1,6 +1,6 @@
 # mojo-ion
 
-[Serialization](https://leo-gan.github.io/serialization/) is the hub for the theory, the history, and the benchmarks.
+>[Serialization](https://leo-gan.github.io/serialization/) is the hub for the theory, the history, and the benchmarks.
 
 A from-scratch Amazon Ion implementation for [Mojo](https://www.modular.com/mojo).
 The runtime and the code generator are written in Mojo. They do not wrap, link,

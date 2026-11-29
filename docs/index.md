@@ -1,5 +1,7 @@
 # mojo-ion
 
+>[Serialization](https://leo-gan.github.io/serialization/) is the hub for the theory, the history, and the benchmarks.
+
 mojo-ion is an [Amazon Ion](https://amazon-ion.github.io/ion-docs/) serializer
 written in [Mojo](https://www.modular.com/mojo). The runtime and the code
 generator are Mojo. They do not wrap ion-c, ion-java, or any other C, C++, or
